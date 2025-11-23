@@ -1,0 +1,5 @@
+{
+  "name": "FindYourShade",
+  "description": "Calculate the shady side of the bus for your upcoming trip.",
+  "requestFramePermissions": []
+}
